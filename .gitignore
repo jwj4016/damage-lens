@@ -1,0 +1,22 @@
+# Dataset and large local files
+New_Sample/
+  New_Sample.zip
+
+  # Python virtual environment
+  .venv/
+
+  # Python cache
+  __pycache__/
+  *.py[cod]
+  *$py.class
+
+  # macOS
+  .DS_Store
+
+  # ML outputs
+  datasets/
+  runs/
+  outputs/
+
+  # Local temp files
+  temp.py
